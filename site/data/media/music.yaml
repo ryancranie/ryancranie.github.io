@@ -75,6 +75,7 @@
   genre: [jangle pop, indie pop, dream pop]
   cover: /img/media/music/reading-writing-and-arithmetic.jpg
   mbid: a3915909-20c5-3dc5-931f-f0f9023bf2d8
+  rating: 4
 
 - title: Either/Or
   creator: Elliott Smith
@@ -208,6 +209,7 @@
   genre: [emo, indie rock, midwest emo]
   cover: /img/media/music/the-power-of-failing.jpg
   mbid: 3ff93a02-eec5-3624-b1fe-7b33a0795cbb
+  rating: 4.5
 
 - title: Sulfur Surfer
   creator: Bladee
@@ -393,6 +395,7 @@
   genre: [alternative rock, alternative, art rock]
   cover: /img/media/music/in-rainbows.jpg
   mbid: 6e335887-60ba-38f0-95af-fae7774336bf
+  rating: 4.5
 
 - title: Minecraft – Volume Alpha
   creator: C418
@@ -717,6 +720,7 @@
   year: 1986
   genre: [new age, ambient, field recordings]
   cover: /img/media/music/green-sfx-version.jpg
+  rating: 4
 
 - title: Charm
   creator: Clairo
@@ -893,6 +897,7 @@
   genre: [emo, punk, indie]
   cover: /img/media/music/fail-better-heal-faster.jpg
   mbid: a24f443d-ffed-487b-97ee-0cc0a63b6264
+  rating: 4
 
 - title: Those Days Are Gone
   creator: Free Throw
