@@ -440,6 +440,7 @@
   status: completed
   cover: /img/media/movies/i-want-to-eat-your-pancreas.jpg
   tmdb_id: 504253
+  rating: 4.5
 
 - title: My Neighbor Totoro
   creator: Hayao Miyazaki
@@ -465,6 +466,7 @@
   status: completed
   cover: /img/media/movies/spirited-away.jpg
   tmdb_id: 129
+  rating: 4
 
 - title: 'Vampire Hunter D: Bloodlust'
   creator: Yoshiaki Kawajiri
@@ -567,3 +569,20 @@
   tmdb_id: 9479
   rating: 3.5
   date: "2026-10"
+
+- title: The Odyssey
+  creator: Christopher Nolan
+  year: 2026
+  genre: [Adventure, Action, Fantasy]
+  status: planning
+  cover: /img/media/movies/the-odyssey.jpg
+  tmdb_id: 1368337
+
+- title: Resident Evil
+  creator: Zach Cregger
+  year: 2026
+  genre: [Horror, Science Fiction, Adventure]
+  status: planning
+  rating: 3.5
+  cover: /img/media/movies/resident-evil.jpg
+  tmdb_id: 1423191

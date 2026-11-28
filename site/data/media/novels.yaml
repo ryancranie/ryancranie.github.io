@@ -32,7 +32,7 @@
   creator: NITRO PLUS
   year: 2009
   genre: [Visual Novel, Science Fiction]
-  status: current
+  status: planning
   cover: /img/media/novels/steins-gate.jpg
   vndb_id: v2002
   genres_locked: true
@@ -107,8 +107,10 @@
   creator: Albert Camus
   year: 1942
   genre: [Classic, Philosophical Fiction]
-  status: planning
+  status: completed
   olid: OL1230613W
   genres_locked: true
   cover: /img/media/novels/the-outsider.jpg
   cover_locked: true
+  rating: 3.5
+  date: "2026-10"
