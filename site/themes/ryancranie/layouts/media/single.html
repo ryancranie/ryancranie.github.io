@@ -130,8 +130,8 @@
   var IN_PROGRESS = {{ cond (eq $type "games") "active" "current" }};
   var FINISHED = ['completed', 'active', 'inactive'];
   /* the lowest rating that ranks in band 0; lower-rated finished entries sort by date with the
-     unrated. Music's sort dropdown: default 4+, rating any, last listened none. */
-  var RATED_MIN = {default: 4, rating: 0.5, last: Infinity};
+     unrated. Music's sort dropdown: default 8+, rating any, last listened none. (Ratings 1–10.) */
+  var RATED_MIN = {default: 8, rating: 1, last: Infinity};
   function ratedMin(){ return orderSel ? RATED_MIN[orderSel.value] || 4 : 0.5; }
   function band(card){
     var s = card.dataset.status;

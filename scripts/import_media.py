@@ -441,10 +441,9 @@ def parse_line(media_type, line):
         raise ValueError(f"unknown status {status!r}")
     rating = rest.pop(0) if rest else ""
     if rating:
-        rating = float(rating)
-        if not (1 <= rating <= 5) or (rating * 2) % 1:
-            raise ValueError(f"rating must be 1-5 in halves, got {rating}")
-        rating = int(rating) if rating.is_integer() else rating
+        if not rating.isdigit() or not 1 <= int(rating) <= 10:
+            raise ValueError(f"rating must be a whole number 1-10, got {rating}")
+        rating = int(rating)
     if not title:
         raise ValueError("missing title")
     return {"title": title, "creator": creator, "year": int(year) if year else None,
