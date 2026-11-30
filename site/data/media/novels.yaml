@@ -3,7 +3,7 @@
   year: 1966
   genre: [Science Fiction, Classic]
   status: completed
-  rating: 4.5
+  rating: 9
   date: "2026-10"
   cover: /img/media/novels/flowers-for-algernon.jpg
   olid: OL515754W
@@ -112,5 +112,5 @@
   genres_locked: true
   cover: /img/media/novels/the-outsider.jpg
   cover_locked: true
-  rating: 3.5
+  rating: 7
   date: "2026-10"

@@ -18,8 +18,8 @@
   var pool;
   try { pool = JSON.parse(document.getElementById('media-pool').textContent); } catch(e){ return; }
 
-  function dots(r){
-    var full = Math.floor(r), half = (r - full) >= 0.5 ? 1 : 0;
+  function dots(r){                       // r = 1–10 → five dots: ● per 2, ◐ for an odd one
+    var full = Math.floor(r / 2), half = r % 2;
     return '<span class="media-rating-on">' + '●'.repeat(full) + '◐'.repeat(half) + '</span>' +
       '<span class="media-rating-off">' + '○'.repeat(5 - full - half) + '</span>';
   }
@@ -46,7 +46,7 @@
     if(creator) creator.textContent = e.creator;
     var rating = card.querySelector('.media-rating');
     rating.innerHTML = e.rating > 0 ? dots(e.rating) : '';
-    rating.setAttribute('aria-label', e.rating + ' out of 5');
+    rating.setAttribute('aria-label', e.rating + ' out of 10');
   }
 
   function shuffle(a){
@@ -81,8 +81,8 @@
     if(now) fill(nowCard, now);
 
     var rest = data.finished.filter(function(e){ return !now || e.id !== now.id; });
-    var favs = shuffle(rest.filter(function(e){ return e.rating >= 4; })).slice(0, 5);
-    var others = shuffle(rest.filter(function(e){ return e.rating < 4; }))
+    var favs = shuffle(rest.filter(function(e){ return e.rating >= 8; })).slice(0, 5);
+    var others = shuffle(rest.filter(function(e){ return e.rating < 8; }))
       .sort(function(a, b){ return b.rating - a.rating; });
     var picks = favs.concat(others).slice(0, row._k || 5);
     row.querySelectorAll('.media-top').forEach(function(card, i){

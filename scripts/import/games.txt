@@ -3,11 +3,11 @@
 # status: completed | active | inactive | planning (default: planning)
 # active = played regularly; counts as completed on the home and media rows.
 
-Counter-Strike 2 | 2023 | active | 5
+Counter-Strike 2 | 2023 | active | 10
 # osu! may not be on Steam; if no cover is found, add one by hand.
-osu! | 2007 | active | 5
-The Last of Us Part I | 2022 | completed | 4.5
-Celeste | 2018 | completed | 4
+osu! | 2007 | active | 10
+The Last of Us Part I | 2022 | completed | 9
+Celeste | 2018 | completed | 8
 
 # In your Steam favourites. Set to planning as asked; switch to active if you play them.
 KovaaK's | 2018
@@ -39,24 +39,24 @@ Tomb Raider | 2013
 Undertale | 2015
 
 # Added 2026-10-25
-Bokura | 2021 | completed | 3.5
-BattleBlock Theater | 2013 | completed | 3
-Castle Crashers | 2008 | completed | 3
+Bokura | 2021 | completed | 7
+BattleBlock Theater | 2013 | completed | 6
+Castle Crashers | 2008 | completed | 6
 Dave the Diver | 2023 | planning
 Disco Elysium | 2019 | planning
-Do Not Feed the Monkeys | 2018 | completed | 3.5
+Do Not Feed the Monkeys | 2018 | completed | 7
 # GeoGuessr may not have a Steam portrait image
 GeoGuessr | 2013 | inactive
-Heavy Rain | 2010 | completed | 3.5
-Stray | 2022 | completed | 4
+Heavy Rain | 2010 | completed | 7
+Stray | 2022 | completed | 8
 Mirror's Edge Catalyst | 2016 | planning
 OMORI | 2020 | planning
-Phasmophobia | 2020 | inactive | 4
-Pico Park | 2019 | completed | 3
-Quake Live | 2010 | inactive | 4.5
-R.E.P.O. | 2025 | completed | 4
-Terraria | 2011 | completed | 3.5
+Phasmophobia | 2020 | inactive | 8
+Pico Park | 2019 | completed | 6
+Quake Live | 2010 | inactive | 9
+R.E.P.O. | 2025 | completed | 8
+Terraria | 2011 | completed | 7
 # A mod, not a Steam app: creator Fabsol, genres locked, title card
-Terraria: Calamity Mod | 2017 | completed | 4
+Terraria: Calamity Mod | 2017 | completed | 8
 # Telltale's Season One
 The Walking Dead | 2012 | planning

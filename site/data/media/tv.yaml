@@ -5,7 +5,7 @@
   status: completed
   cover: /img/media/tv/better-call-saul.jpg
   tmdb_id: 60059
-  rating: 5
+  rating: 10
 
 - title: BoJack Horseman
   creator: Raphael Bob-Waksberg
@@ -14,7 +14,7 @@
   status: completed
   cover: /img/media/tv/bojack-horseman.jpg
   tmdb_id: 61222
-  rating: 3.5
+  rating: 7
 
 - title: Breaking Bad
   creator: Vince Gilligan
@@ -23,7 +23,7 @@
   status: completed
   cover: /img/media/tv/breaking-bad.jpg
   tmdb_id: 1396
-  rating: 5
+  rating: 10
 
 - title: Friends
   creator: Marta Kauffman
@@ -32,7 +32,7 @@
   status: completed
   cover: /img/media/tv/friends.jpg
   tmdb_id: 1668
-  rating: 3
+  rating: 6
 
 - title: 'Cyberpunk: Edgerunners'
   creator: Rafał Jaki
@@ -57,7 +57,7 @@
   status: completed
   cover: /img/media/tv/death-note.jpg
   tmdb_id: 13916
-  rating: 4
+  rating: 8
   date: "2026-08"
 
 - title: Fate/Zero
@@ -99,7 +99,7 @@
   status: completed
   cover: /img/media/tv/serial-experiments-lain.jpg
   tmdb_id: 1087
-  rating: 4
+  rating: 8
 
 - title: Sword Art Online S1
   creator: Gunma TV
@@ -108,7 +108,7 @@
   status: completed
   cover: /img/media/tv/sword-art-online.jpg
   tmdb_id: 45782
-  rating: 3
+  rating: 6
 
 - title: Toradora!
   creator: TV Tokyo
@@ -125,7 +125,7 @@
   status: completed
   cover: /img/media/tv/your-lie-in-april.jpg
   tmdb_id: 61663
-  rating: 4.5
+  rating: 9
 
 - title: Angel Beats!
   creator: CBC

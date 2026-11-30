@@ -67,12 +67,13 @@
   {{- $scrobbleText := "" -}}
   {{- if gt $scrobbles 0 }}{{ $scrobbleText = printf "%s %s" (lang.FormatNumberCustom 0 $scrobbles "- . ,") (cond (eq $scrobbles 1) "scrobble" "scrobbles") }}{{ end }}
   {{- $label := slice -}}
-  {{- if gt $rating 0 }}{{ $label = $label | append (printf "%v out of 5" $rating) }}{{ end -}}
+  {{- if gt $rating 0 }}{{ $label = $label | append (printf "%v out of 10" $rating) }}{{ end -}}
   {{- with $scrobbleText }}{{ $label = $label | append . }}{{ end }}
   <p class="media-rating"{{ with $label }} aria-label="{{ delimit . ", " }}"{{ end }}>
     {{- if gt $rating 0 -}}
-      {{- $full := int (math.Floor $rating) -}}
-      {{- $half := cond (ge (sub $rating $full) 0.5) 1 0 -}}
+      {{- /* rating 1–10 → five dots: ● per 2, ◐ for an odd one */ -}}
+      {{- $full := int (math.Floor (div $rating 2)) -}}
+      {{- $half := mod (int $rating) 2 -}}
       <span class="media-rating-on">{{ strings.Repeat $full "●" }}{{ strings.Repeat $half "◐" }}</span><span class="media-rating-off">{{ strings.Repeat (sub (sub 5 $full) $half) "○" }}</span>
     {{- end -}}
     {{- with $scrobbleText -}}

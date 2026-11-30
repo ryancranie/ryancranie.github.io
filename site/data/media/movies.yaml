@@ -21,7 +21,7 @@
   status: completed
   cover: /img/media/movies/the-boy-and-the-heron.jpg
   tmdb_id: 508883
-  rating: 3
+  rating: 6
 
 - title: 'Puss in Boots: The Last Wish'
   creator: Joel Crawford
@@ -38,7 +38,7 @@
   status: completed
   cover: /img/media/movies/parasite.jpg
   tmdb_id: 496243
-  rating: 4.5
+  rating: 9
 
 - title: The Lighthouse
   creator: Robert Eggers
@@ -95,7 +95,7 @@
   status: completed
   cover: /img/media/movies/interstellar.jpg
   tmdb_id: 157336
-  rating: 4
+  rating: 8
 
 - title: Whiplash
   creator: Damien Chazelle
@@ -104,7 +104,7 @@
   status: completed
   cover: /img/media/movies/whiplash.jpg
   tmdb_id: 244786
-  rating: 4.5
+  rating: 9
 
 - title: Django Unchained
   creator: Quentin Tarantino
@@ -201,7 +201,7 @@
   status: completed
   cover: /img/media/movies/coraline.jpg
   tmdb_id: 14836
-  rating: 4
+  rating: 8
 
 - title: Harry Potter and the Half-Blood Prince
   creator: David Yates
@@ -266,7 +266,7 @@
   status: completed
   cover: /img/media/movies/little-miss-sunshine.jpg
   tmdb_id: 773
-  rating: 5
+  rating: 10
 
 - title: Paprika
   creator: Satoshi Kon
@@ -275,7 +275,7 @@
   status: completed
   cover: /img/media/movies/paprika.jpg
   tmdb_id: 4977
-  rating: 3.5
+  rating: 7
 
 - title: Harry Potter and the Goblet of Fire
   creator: Mike Newell
@@ -300,7 +300,7 @@
   status: completed
   cover: /img/media/movies/howl-s-moving-castle.jpg
   tmdb_id: 4935
-  rating: 4
+  rating: 8
 
 - title: 'Team America: World Police'
   creator: Trey Parker
@@ -349,7 +349,7 @@
   status: completed
   cover: /img/media/movies/good-will-hunting.jpg
   tmdb_id: 489
-  rating: 5
+  rating: 10
 
 - title: Space Jam
   creator: Joe Pytka
@@ -366,7 +366,7 @@
   status: completed
   cover: /img/media/movies/kiki-s-delivery-service.jpg
   tmdb_id: 16859
-  rating: 5
+  rating: 10
 
 - title: Pinocchio
   creator: Hamilton Luske, Ben Sharpsteen, Norman Ferguson, T. Hee, Jack Kinney, Bill Roberts, Wilfred Jackson
@@ -383,7 +383,7 @@
   status: completed
   cover: /img/media/movies/a-silent-voice-the-movie.jpg
   tmdb_id: 378064
-  rating: 4
+  rating: 8
 
 - title: Akira
   creator: Katsuhiro Otomo
@@ -440,7 +440,7 @@
   status: completed
   cover: /img/media/movies/i-want-to-eat-your-pancreas.jpg
   tmdb_id: 504253
-  rating: 4.5
+  rating: 9
 
 - title: My Neighbor Totoro
   creator: Hayao Miyazaki
@@ -449,7 +449,7 @@
   status: completed
   cover: /img/media/movies/my-neighbor-totoro.jpg
   tmdb_id: 8392
-  rating: 4.5
+  rating: 9
 
 - title: 'Neon Genesis Evangelion: The End of Evangelion'
   creator: Kazuya Tsurumaki, Hideaki Anno
@@ -466,7 +466,7 @@
   status: completed
   cover: /img/media/movies/spirited-away.jpg
   tmdb_id: 129
-  rating: 4
+  rating: 8
 
 - title: 'Vampire Hunter D: Bloodlust'
   creator: Yoshiaki Kawajiri
@@ -475,7 +475,7 @@
   status: completed
   cover: /img/media/movies/vampire-hunter-d-bloodlust.jpg
   tmdb_id: 15999
-  rating: 3.5
+  rating: 7
 
 - title: Whisper of the Heart
   creator: Yoshifumi Kondo
@@ -508,7 +508,7 @@
   status: completed
   cover: /img/media/movies/from-up-on-poppy-hill.jpg
   tmdb_id: 83389
-  rating: 4
+  rating: 8
 
 - title: Ghost in the Shell
   creator: Mamoru Oshii
@@ -525,7 +525,7 @@
   status: completed
   cover: /img/media/movies/perfect-blue.jpg
   tmdb_id: 10494
-  rating: 4
+  rating: 8
 
 - title: Princess Mononoke
   creator: Hayao Miyazaki
@@ -534,7 +534,7 @@
   status: completed
   cover: /img/media/movies/princess-mononoke.jpg
   tmdb_id: 128
-  rating: 4.5
+  rating: 9
 
 - title: The Garden of Words
   creator: Makoto Shinkai
@@ -567,7 +567,7 @@
   status: completed
   cover: /img/media/movies/the-nightmare-before-christmas.jpg
   tmdb_id: 9479
-  rating: 3.5
+  rating: 7
   date: "2026-10"
 
 - title: The Odyssey
@@ -583,7 +583,7 @@
   year: 2026
   genre: [Horror, Science Fiction, Adventure]
   status: planning
-  rating: 3.5
+  rating: 7
   cover: /img/media/movies/resident-evil.jpg
   tmdb_id: 1423191
 
@@ -592,7 +592,7 @@
   year: 2019
   genre: [Drama, Thriller, Crime]
   status: completed
-  rating: 4
+  rating: 8
   cover: /img/media/movies/uncut-gems.jpg
   tmdb_id: 473033
 

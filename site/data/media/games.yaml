@@ -3,7 +3,7 @@
   year: 2023
   genre: [Action, Free To Play]
   status: active
-  rating: 4.5
+  rating: 9
   cover: /img/media/games/counter-strike-2.jpg
   steam_appid: 730
 
@@ -12,7 +12,7 @@
   year: 2022
   genre: [Action, Adventure]
   status: completed
-  rating: 4.5
+  rating: 9
   cover: /img/media/games/the-last-of-ustm-part-i.jpg
   steam_appid: 1888930
   date: "2024-11"
@@ -22,7 +22,7 @@
   year: 2018
   genre: [Action, Adventure, Indie]
   status: completed
-  rating: 4
+  rating: 8
   cover: /img/media/games/celeste.jpg
   steam_appid: 504230
 
@@ -33,14 +33,14 @@
   status: active
   cover: /img/media/games/kovaak-s.jpg
   steam_appid: 824270
-  rating: 4
+  rating: 8
 
 - title: Rocket League
   creator: ''
   year: 2015
   genre: [Sports, Racing]
   status: inactive
-  rating: 3.5
+  rating: 7
   genres_locked: true
   cover: /img/media/games/rocket-league.jpg
 
@@ -115,7 +115,7 @@
   status: completed
   cover: /img/media/games/it-takes-two.jpg
   steam_appid: 1426210
-  rating: 4.5
+  rating: 9
 
 - title: Lethal Company
   creator: Zeekerss
@@ -140,7 +140,7 @@
   status: completed
   cover: /img/media/games/papers-please.jpg
   steam_appid: 239030
-  rating: 4.5
+  rating: 9
 
 - title: PC Building Simulator
   creator: Claudiu Kiss
@@ -173,7 +173,7 @@
   status: completed
   cover: /img/media/games/portal-2.jpg
   steam_appid: 620
-  rating: 4
+  rating: 8
 
 - title: Resident Evil 2
   creator: CAPCOM Co., Ltd.
@@ -198,7 +198,7 @@
   status: completed
   cover: /img/media/games/a-short-hike.jpg
   steam_appid: 1055540
-  rating: 4
+  rating: 8
 
 - title: Stardew Valley
   creator: ConcernedApe
@@ -221,7 +221,7 @@
   year: 2007
   genre: [Rhythm]
   status: active
-  rating: 5
+  rating: 10
   cover: /img/media/games/osu.jpg
   genres_locked: true
 
@@ -238,7 +238,7 @@
   year: 2021
   genre: [Action, Adventure, Casual]
   status: completed
-  rating: 3.5
+  rating: 7
   cover: /img/media/games/bokura.jpg
   steam_appid: 1801110
 
@@ -247,7 +247,7 @@
   year: 2013
   genre: [Action, Adventure, Casual]
   status: completed
-  rating: 3
+  rating: 6
   cover: /img/media/games/battleblock-theater.jpg
   steam_appid: 238460
 
@@ -256,7 +256,7 @@
   year: 2008
   genre: [Action, Adventure, Casual]
   status: completed
-  rating: 3
+  rating: 6
   cover: /img/media/games/castle-crashers.jpg
   steam_appid: 204360
 
@@ -281,7 +281,7 @@
   year: 2018
   genre: [Indie, Simulation, Strategy]
   status: completed
-  rating: 3.5
+  rating: 7
   cover: /img/media/games/do-not-feed-the-monkeys.jpg
   steam_appid: 658850
 
@@ -298,7 +298,7 @@
   year: 2010
   genre: [Action, Adventure]
   status: completed
-  rating: 3.5
+  rating: 7
   cover: /img/media/games/heavy-rain.jpg
   steam_appid: 960910
 
@@ -307,7 +307,7 @@
   year: 2022
   genre: [Adventure, Indie]
   status: completed
-  rating: 4
+  rating: 8
   cover: /img/media/games/stray.jpg
   steam_appid: 1332010
 
@@ -332,7 +332,7 @@
   year: 2020
   genre: [Action, Indie, Early Access]
   status: inactive
-  rating: 4
+  rating: 8
   cover: /img/media/games/phasmophobia.jpg
   steam_appid: 739630
 
@@ -341,7 +341,7 @@
   year: 2019
   genre: [Action, Casual, Indie]
   status: completed
-  rating: 3
+  rating: 6
   cover: /img/media/games/pico-park.jpg
   steam_appid: 1509960
 
@@ -350,7 +350,7 @@
   year: 2010
   genre: [Action]
   status: inactive
-  rating: 4.5
+  rating: 9
   cover: /img/media/games/quake-live.jpg
   steam_appid: 282440
 
@@ -359,7 +359,7 @@
   year: 2025
   genre: [Action, Early Access]
   status: inactive
-  rating: 3
+  rating: 6
   cover: /img/media/games/r-e-p-o.jpg
   steam_appid: 3241660
 
@@ -368,7 +368,7 @@
   year: 2011
   genre: [Action, Adventure, Indie]
   status: completed
-  rating: 3.5
+  rating: 7
   cover: /img/media/games/terraria.jpg
   steam_appid: 105600
 
@@ -377,7 +377,7 @@
   year: 2017
   genre: [Action, Adventure]
   status: completed
-  rating: 4
+  rating: 8
   genres_locked: true
   cover: /img/media/games/terraria-calamity-mod.jpg
   cover_locked: true

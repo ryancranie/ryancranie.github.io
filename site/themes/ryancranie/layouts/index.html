@@ -18,7 +18,7 @@
 {{ range $types }}
   {{ $ranked := where (partial "media-ranked.html" (partialCached "media-entries.html" .key .key)) "nsfw" "ne" true }}
   {{ if $ranked }}
-    {{ $favs := where $ranked "rating" "ge" 4 }}
+    {{ $favs := where $ranked "rating" "ge" 8 }}
     {{ $pool = merge $pool (dict .key (cond (gt (len $favs) 0) $favs $ranked)) }}
     {{ $picks = $picks | append (dict "key" .key "label" .label "item" (index $ranked 0)) }}
   {{ end }}

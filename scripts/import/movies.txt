@@ -1,7 +1,7 @@
 # Movies to import
 # Format: Title | Year | status | rating
 # status: completed | current | planning | active (default: planning)
-# rating: 1-5, halves allowed (optional)
+# rating: 1-10, whole numbers (optional)
 
 Kung Fu Panda 4 | 2024
 Spider-Man: Across the Spider-Verse | 2023

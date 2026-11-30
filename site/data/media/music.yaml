@@ -4,7 +4,7 @@
   genre: [shoegaze, post-punk, drone]
   cover: /img/media/music/deathconsciousness.jpg
   mbid: bb449522-eefd-3d7e-b712-b2cf7e9de0b1
-  rating: 4.5
+  rating: 9
 
 - title: American Football
   creator: American Football
@@ -12,7 +12,7 @@
   genre: [math rock, midwest emo, indie rock]
   cover: /img/media/music/american-football.jpg
   mbid: 8e40a68c-58e8-3c92-a763-645fda2ce8a7
-  rating: 4
+  rating: 8
   cover_locked: true
 
 - title: Music Has the Right to Children
@@ -21,7 +21,7 @@
   genre: [idm, ambient, electronic]
   cover: /img/media/music/music-has-the-right-to-children.jpg
   mbid: 17d74d52-c92b-3b8d-9f87-218ab2d1c4a0
-  rating: 5
+  rating: 10
 
 - title: Static & Silence
   creator: The Sundays
@@ -29,7 +29,7 @@
   genre: [dream pop, pop rock]
   cover: /img/media/music/static-silence.jpg
   mbid: 8d693db5-6f59-3da2-bec2-e1b782292606
-  rating: 4.5
+  rating: 9
 
 - title: Grace
   creator: Jeff Buckley
@@ -37,7 +37,7 @@
   genre: [singer-songwriter, alternative rock, rock]
   cover: /img/media/music/grace.jpg
   mbid: ea29c347-696f-3165-986d-7bad1394b178
-  rating: 5
+  rating: 10
   comment: it's never over
 
 - title: Blind
@@ -60,14 +60,14 @@
   cover: /img/media/music/u.jpg
   year: 2026
   mbid: cec81633-5419-4f92-b0ac-6e9c508a042f
-  rating: 5
+  rating: 10
 
 - title: Animals
   creator: TTNG
   year: 2008
   genre: [math rock, emo, indie rock]
   cover: /img/media/music/animals.jpg
-  rating: 4
+  rating: 8
 
 - title: Reading, Writing and Arithmetic
   creator: The Sundays
@@ -75,7 +75,7 @@
   genre: [jangle pop, indie pop, dream pop]
   cover: /img/media/music/reading-writing-and-arithmetic.jpg
   mbid: a3915909-20c5-3dc5-931f-f0f9023bf2d8
-  rating: 4
+  rating: 8
 
 - title: Either/Or
   creator: Elliott Smith
@@ -83,7 +83,7 @@
   genre: [singer-songwriter, indie folk, indie pop]
   cover: /img/media/music/either-or.jpg
   mbid: dfb85157-313b-3f5f-8739-a5162bcb6345
-  rating: 4
+  rating: 8
 
 - title: Jhazmyne’s Lullaby
   creator: 7 Angels 7 Plagues
@@ -91,7 +91,7 @@
   cover: /img/media/music/jhazmynes-lullaby.jpg
   year: 2001
   mbid: 286238b4-e4b5-3022-82ac-9fa8d4c89752
-  rating: 5
+  rating: 10
 
 - title: Disintegration
   creator: The Cure
@@ -99,7 +99,7 @@
   cover: /img/media/music/disintegration.jpg
   year: 1989
   mbid: 494bf606-d2f7-36d0-8340-eadad8601d2b
-  rating: 4
+  rating: 8
 
 - title: choke enough
   creator: Oklou
@@ -121,7 +121,7 @@
   genre: [doom metal, death-doom metal, death metal]
   cover: /img/media/music/brave-murder-day.jpg
   mbid: 9a86748d-33f5-37f8-a9f9-8be806d0ed92
-  rating: 4
+  rating: 8
 
 - title: Redeemer
   creator: Norma Jean
@@ -129,7 +129,7 @@
   genre: [metalcore]
   cover: /img/media/music/redeemer.jpg
   mbid: b189f240-1ddd-3222-947a-d3ff3f6147fd
-  rating: 4.5
+  rating: 9
 
 - title: the book about my idle plot on a vague anxiety
   creator: toe
@@ -137,7 +137,7 @@
   genre: [math rock, post-rock, rock]
   cover: /img/media/music/the-book-about-my-idle-plot-on-a-vague-anxiety.jpg
   mbid: ba24af71-9a64-4e8f-b3a5-ffb8c5fd9f40
-  rating: 4
+  rating: 8
 
 - title: Tomorrow’s Harvest
   creator: Boards of Canada
@@ -172,7 +172,7 @@
   genre: [ambient pop, cloud rap, art pop]
   cover: /img/media/music/e.jpg
   mbid: 4d5b83dc-85b6-42c6-977e-46dd9e9d8e58
-  rating: 3.5
+  rating: 7
 
 - title: I Love My Computer
   creator: Ninajirachi
@@ -194,7 +194,7 @@
   genre: [progressive metal, deathcore, blackgaze]
   cover: /img/media/music/en-glad-titel-pa-en-sorglig-skiva.jpg
   mbid: 989706e7-b742-4375-b19c-21bf9d951986
-  rating: 4
+  rating: 8
 
 - title: Syro
   creator: Aphex Twin
@@ -209,7 +209,7 @@
   genre: [emo, indie rock, midwest emo]
   cover: /img/media/music/the-power-of-failing.jpg
   mbid: 3ff93a02-eec5-3624-b1fe-7b33a0795cbb
-  rating: 4.5
+  rating: 9
 
 - title: Sulfur Surfer
   creator: Bladee
@@ -238,7 +238,7 @@
   genre: [ambient techno, idm]
   cover: /img/media/music/selected-ambient-works-8592.jpg
   mbid: 6842c81d-ea77-3dfd-abf7-4323add3f4d4
-  rating: 4
+  rating: 8
 
 - title: Inferno
   creator: Boards of Canada
@@ -260,7 +260,7 @@
   genre: [electronic, idm, ambient]
   cover: /img/media/music/i-care-because-you-do.jpg
   mbid: 79c6d3be-251c-3644-b07e-09d738e15a84
-  rating: 4
+  rating: 8
 
 - title: Three Imaginary Boys
   creator: The Cure
@@ -337,7 +337,7 @@
   cover: /img/media/music/2.jpg
   year: 2023
   mbid: d74b2021-d5a7-46ec-9c89-7098e00c7db7
-  rating: 2
+  rating: 4
 
 - title: Scrapclub
   creator: Pradaaslife
@@ -366,7 +366,7 @@
   genre: [new wave, post-punk, alternative rock]
   cover: /img/media/music/kiss-me-kiss-me-kiss-me.jpg
   mbid: ab132c83-097a-33f0-b557-edd6b6ce1c7d
-  rating: 3.5
+  rating: 7
 
 - title: Crest
   creator: Bladee & Ecco2K
@@ -395,7 +395,7 @@
   genre: [alternative rock, alternative, art rock]
   cover: /img/media/music/in-rainbows.jpg
   mbid: 6e335887-60ba-38f0-95af-fae7774336bf
-  rating: 4.5
+  rating: 9
 
 - title: Minecraft – Volume Alpha
   creator: C418
@@ -417,7 +417,7 @@
   genre: [noise rock, art punk, jazz fusion]
   cover: /img/media/music/629d4a.jpg
   mbid: 784bfc09-7d27-3902-aefe-50eafdc0566d
-  rating: 3.5
+  rating: 7
   nsfw: true
 
 - title: Songs About Leaving
@@ -489,14 +489,14 @@
   cover: /img/media/music/d0d191.jpg
   year: 2024
   mbid: 1131db36-1425-4de4-8ae3-222641c0e77e
-  rating: 3.5
+  rating: 7
 
 - title: For Lovers
   creator: Lamp
   year: 2004
   genre: [shibuya-kei, pop, bossa nova]
   cover: /img/media/music/for-lovers.jpg
-  rating: 4.5
+  rating: 9
 
 - title: D>E>A>T>H>M>E>T>A>L
   creator: Panchiko
@@ -518,7 +518,7 @@
   genre: [cloud rap, emo rap, trap]
   cover: /img/media/music/icedancer.jpg
   mbid: a802c9ce-5017-421f-9a16-b18740f677e4
-  rating: 3.5
+  rating: 7
 
 - title: Hi Scores
   creator: Boards of Canada
@@ -635,7 +635,7 @@
   genre: [anti-folk, folk punk, sadcore]
   cover: /img/media/music/tomorrow-is-nearly-yesterday-and-everyday-is-stupid.jpg
   mbid: d4b45131-0534-4cad-974b-163e6a25e9ab
-  rating: 3.5
+  rating: 7
 
 - title: Don't Piss On Me, I'm Already Dead
   creator: Crywank
@@ -671,7 +671,7 @@
   genre: [lo-fi, bedroom pop, indie]
   cover: /img/media/music/amy-locust-whatever.jpg
   mbid: 395b3c1f-3db0-4901-ac0c-c1667479aebe
-  rating: 1
+  rating: 2
 
 - title: Wearing Beige on a Grey Day
   creator: Crywank
@@ -706,7 +706,7 @@
   year: 2020
   genre: [folk, experimental, indie folk]
   cover: /img/media/music/single-use-stress-balls.jpg
-  rating: 4
+  rating: 8
 
 - title: Ants From Up There
   creator: Black Country, New Road
@@ -720,7 +720,7 @@
   year: 1986
   genre: [new age, ambient, field recordings]
   cover: /img/media/music/green-sfx-version.jpg
-  rating: 4
+  rating: 8
 
 - title: Charm
   creator: Clairo
@@ -829,7 +829,7 @@
   genre: [singer-songwriter, indie folk, folk]
   cover: /img/media/music/a-crow-looked-at-me.jpg
   mbid: ef53005d-918f-49c1-9e65-4c595d5939ae
-  rating: 3.5
+  rating: 7
 
 - title: 27 Demos
   creator: Margo Guryan
@@ -889,7 +889,7 @@
   genre: [electropop, pop, dance-pop]
   cover: /img/media/music/brat.jpg
   mbid: e0fdb431-0109-420d-8a37-f99eaeb4d671
-  rating: 4
+  rating: 8
 
 - title: Fail Better, Heal Faster
   creator: Fail Better, Heal Faster
@@ -897,7 +897,7 @@
   genre: [emo, punk, indie]
   cover: /img/media/music/fail-better-heal-faster.jpg
   mbid: a24f443d-ffed-487b-97ee-0cc0a63b6264
-  rating: 4
+  rating: 8
 
 - title: Those Days Are Gone
   creator: Free Throw
@@ -932,7 +932,7 @@
   genre: [lo-fi, rock, twee pop]
   cover: /img/media/music/starry-cat.jpg
   mbid: b3749275-2631-4bc8-9188-75610fa830be
-  rating: 3
+  rating: 6
 
 - title: Baby
   creator: Born Without Bones
