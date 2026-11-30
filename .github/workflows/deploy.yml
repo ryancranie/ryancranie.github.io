@@ -22,6 +22,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          # The main ruleset only lets deploy keys push (GitHub Actions can't be a bypass actor on this repo),
+          # so the Last.fm sync pushes with its own write deploy key. Without the secret, checkout uses the token.
+          ssh-key: ${{ secrets.SYNC_DEPLOY_KEY }}
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -48,9 +51,11 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "music: lastfm sync"
-          # rebase onto anything pushed meanwhile, so the sync never clobbers newer commits
-          git pull --rebase origin main || { git rebase --abort; exit 1; }
+          # [skip ci]: a deploy-key push starts a workflow run; this run already builds and deploys it
+          git commit -m "music: lastfm sync [skip ci]"
+          # rebase onto anything pushed meanwhile, so the sync never clobbers newer commits;
+          # --autostash: the sync also rewrites tracked files it doesn't commit (scripts/import/cache.json, reports)
+          git pull --rebase --autostash origin main || { git rebase --abort; exit 1; }
           git push origin HEAD:main
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
