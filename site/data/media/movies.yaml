@@ -118,7 +118,7 @@
   creator: Sam Fell, Chris Butler
   year: 2012
   genre: [Family, Animation, Adventure]
-  status: planning
+  status: completed
   cover: /img/media/movies/paranorman.jpg
   tmdb_id: 77174
 
@@ -440,6 +440,7 @@
   status: completed
   cover: /img/media/movies/i-want-to-eat-your-pancreas.jpg
   tmdb_id: 504253
+  rating: 4.5
 
 - title: My Neighbor Totoro
   creator: Hayao Miyazaki
@@ -465,6 +466,7 @@
   status: completed
   cover: /img/media/movies/spirited-away.jpg
   tmdb_id: 129
+  rating: 4
 
 - title: 'Vampire Hunter D: Bloodlust'
   creator: Yoshiaki Kawajiri
@@ -567,3 +569,238 @@
   tmdb_id: 9479
   rating: 3.5
   date: "2026-10"
+
+- title: The Odyssey
+  creator: Christopher Nolan
+  year: 2026
+  genre: [Adventure, Action, Fantasy]
+  status: planning
+  cover: /img/media/movies/the-odyssey.jpg
+  tmdb_id: 1368337
+
+- title: Resident Evil
+  creator: Zach Cregger
+  year: 2026
+  genre: [Horror, Science Fiction, Adventure]
+  status: planning
+  rating: 3.5
+  cover: /img/media/movies/resident-evil.jpg
+  tmdb_id: 1423191
+
+- title: Uncut Gems
+  creator: Benny Safdie, Josh Safdie
+  year: 2019
+  genre: [Drama, Thriller, Crime]
+  status: completed
+  rating: 4
+  cover: /img/media/movies/uncut-gems.jpg
+  tmdb_id: 473033
+
+- title: Obsession
+  creator: Curry Barker
+  year: 2026
+  genre: [Horror, Thriller]
+  status: completed
+  cover: /img/media/movies/obsession.jpg
+  tmdb_id: 1339713
+
+- title: Backrooms
+  creator: Kane Parsons
+  year: 2026
+  genre: [Horror, Mystery, Science Fiction]
+  status: completed
+  cover: /img/media/movies/backrooms.jpg
+  tmdb_id: 1083381
+
+- title: Hoppers
+  creator: Daniel Chong
+  year: 2026
+  genre: [Animation, Adventure, Comedy]
+  status: completed
+  cover: /img/media/movies/hoppers.jpg
+  tmdb_id: 1327819
+
+- title: The Truman Show
+  creator: Peter Weir
+  year: 1998
+  genre: [Comedy, Drama]
+  status: completed
+  cover: /img/media/movies/the-truman-show.jpg
+  tmdb_id: 37165
+
+- title: Eternal Sunshine of the Spotless Mind
+  creator: Michel Gondry
+  year: 2004
+  genre: [Science Fiction, Drama, Romance]
+  status: planning
+  cover: /img/media/movies/eternal-sunshine-of-the-spotless-mind.jpg
+  tmdb_id: 38
+
+- title: The Substance
+  creator: Coralie Fargeat
+  year: 2024
+  genre: [Horror, Science Fiction]
+  status: completed
+  cover: /img/media/movies/the-substance.jpg
+  tmdb_id: 933260
+
+- title: Amélie
+  creator: Jean-Pierre Jeunet
+  year: 2001
+  genre: [Comedy, Romance]
+  status: planning
+  cover: /img/media/movies/amelie.jpg
+  tmdb_id: 194
+
+- title: Blade Runner
+  creator: Ridley Scott
+  year: 1982
+  genre: [Science Fiction, Drama, Thriller]
+  status: planning
+  cover: /img/media/movies/blade-runner.jpg
+  tmdb_id: 78
+
+- title: Blade Runner 2049
+  creator: Denis Villeneuve
+  year: 2017
+  genre: [Science Fiction, Drama]
+  status: planning
+  cover: /img/media/movies/blade-runner-2049.jpg
+  tmdb_id: 335984
+
+- title: Dead Poets Society
+  creator: Peter Weir
+  year: 1989
+  genre: [Drama]
+  status: planning
+  cover: /img/media/movies/dead-poets-society.jpg
+  tmdb_id: 207
+
+- title: Forrest Gump
+  creator: Robert Zemeckis
+  year: 1994
+  genre: [Comedy, Drama, Romance]
+  status: planning
+  cover: /img/media/movies/forrest-gump.jpg
+  tmdb_id: 13
+
+- title: Friday the 13th
+  creator: Sean S. Cunningham
+  year: 1980
+  genre: [Horror]
+  status: planning
+  cover: /img/media/movies/friday-the-13th.jpg
+  tmdb_id: 4488
+
+- title: John Wick
+  creator: Chad Stahelski
+  year: 2014
+  genre: [Action, Thriller]
+  status: planning
+  cover: /img/media/movies/john-wick.jpg
+  tmdb_id: 245891
+
+- title: LA BOLA NEGRA
+  creator: Javier Ambrossi, Javier Calvo
+  year: 2026
+  genre: [Drama, War]
+  status: planning
+  cover: /img/media/movies/la-bola-negra.jpg
+  tmdb_id: 1422041
+
+- title: Moonlight
+  creator: Barry Jenkins
+  year: 2016
+  genre: [Drama]
+  status: planning
+  cover: /img/media/movies/moonlight.jpg
+  tmdb_id: 376867
+
+- title: Primetime
+  creator: Lance Oppenheim
+  year: 2026
+  genre: [Thriller, Drama, Crime]
+  status: planning
+  cover: /img/media/movies/primetime.jpg
+  tmdb_id: 1375441
+
+- title: Pulp Fiction
+  creator: Quentin Tarantino
+  year: 1994
+  genre: [Thriller, Crime, Comedy]
+  status: planning
+  cover: /img/media/movies/pulp-fiction.jpg
+  tmdb_id: 680
+
+- title: Se7en
+  creator: David Fincher
+  year: 1995
+  genre: [Crime, Mystery, Thriller]
+  status: planning
+  cover: /img/media/movies/se7en.jpg
+  tmdb_id: 807
+
+- title: The Drama
+  creator: Kristoffer Borgli
+  year: 2026
+  genre: [Romance, Comedy, Drama]
+  status: planning
+  cover: /img/media/movies/the-drama.jpg
+  tmdb_id: 1325734
+
+- title: The Godfather
+  creator: Francis Ford Coppola
+  year: 1972
+  genre: [Drama, Crime]
+  status: planning
+  cover: /img/media/movies/the-godfather.jpg
+  tmdb_id: 238
+
+- title: 'The Hunger Games: Sunrise on the Reaping'
+  creator: Francis Lawrence
+  year: 2026
+  genre: [Science Fiction, Action, Adventure]
+  status: planning
+  cover: /img/media/movies/the-hunger-games-sunrise-on-the-reaping.jpg
+  tmdb_id: 1300968
+
+- title: The Pursuit of Happyness
+  creator: Gabriele Muccino
+  year: 2006
+  genre: [Drama]
+  status: planning
+  cover: /img/media/movies/the-pursuit-of-happyness.jpg
+  tmdb_id: 1402
+
+- title: The Shawshank Redemption
+  creator: Frank Darabont
+  year: 1994
+  genre: [Drama, Crime]
+  status: planning
+  cover: /img/media/movies/the-shawshank-redemption.jpg
+  tmdb_id: 278
+
+- title: The Shining
+  creator: Stanley Kubrick
+  year: 1980
+  genre: [Horror, Thriller]
+  status: planning
+  cover: /img/media/movies/the-shining.jpg
+  tmdb_id: 694
+
+- title: The Social Network
+  creator: David Fincher
+  year: 2010
+  genre: [Drama]
+  status: planning
+  cover: /img/media/movies/the-social-network.jpg
+  tmdb_id: 37799
+
+- title: Warfare
+  creator: Ray Mendoza, Alex Garland
+  year: 2025
+  genre: [War, Action]
+  status: planning
+  cover: /img/media/movies/warfare.jpg
+  tmdb_id: 1241436
+

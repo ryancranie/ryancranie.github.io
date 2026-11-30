@@ -342,3 +342,43 @@
   status: planning
   cover: /img/media/tv/violet-evergarden.jpg
   tmdb_id: 75214
+
+- title: Chernobyl
+  creator: Craig Mazin
+  year: 2019
+  genre: [Drama]
+  status: planning
+  cover: /img/media/tv/chernobyl.jpg
+  tmdb_id: 87108
+
+- title: Pluribus
+  creator: Vince Gilligan
+  year: 2025
+  genre: [Drama, Sci-Fi & Fantasy]
+  status: planning
+  cover: /img/media/tv/pluribus.jpg
+  tmdb_id: 225171
+
+- title: The Sopranos
+  creator: David Chase
+  year: 1999
+  genre: [Crime, Drama]
+  status: planning
+  cover: /img/media/tv/the-sopranos.jpg
+  tmdb_id: 1398
+
+- title: The Wire
+  creator: David Simon
+  year: 2002
+  genre: [Crime, Drama]
+  status: planning
+  cover: /img/media/tv/the-wire.jpg
+  tmdb_id: 1438
+
+- title: True Detective
+  creator: Nic Pizzolatto
+  year: 2014
+  genre: [Drama, Mystery]
+  status: planning
+  cover: /img/media/tv/true-detective.jpg
+  tmdb_id: 46648
