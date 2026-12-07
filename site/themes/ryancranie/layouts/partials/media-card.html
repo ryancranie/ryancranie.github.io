@@ -61,7 +61,7 @@
     {{- with $month }}<span class="media-date">{{ .Format "Jan 2006" }}</span>{{ end }}
   </div>
   {{- end }}
-  {{- /* music type pages: listened albums' scrobble count after the dots ("●●●●○ · 2,000 scrobbles") */ -}}
+  {{- /* music type pages: listened albums' scrobble count after the dots (five dots, then "· 2,000 scrobbles") */ -}}
   {{- $scrobbles := 0 -}}
   {{- if and (not .compact) (eq $status "completed") }}{{ $scrobbles = int ($i.scrobbles | default 0) }}{{ end -}}
   {{- $scrobbleText := "" -}}
@@ -71,10 +71,9 @@
   {{- with $scrobbleText }}{{ $label = $label | append . }}{{ end }}
   <p class="media-rating"{{ with $label }} aria-label="{{ delimit . ", " }}"{{ end }}>
     {{- if gt $rating 0 -}}
-      {{- /* rating 1–10 → five dots: ● per 2, ◐ for an odd one */ -}}
-      {{- $full := int (math.Floor (div $rating 2)) -}}
-      {{- $half := mod (int $rating) 2 -}}
-      <span class="media-rating-on">{{ strings.Repeat $full "●" }}{{ strings.Repeat $half "◐" }}</span><span class="media-rating-off">{{ strings.Repeat (sub (sub 5 $full) $half) "○" }}</span>
+      {{- /* rating 1–10 → five dots drawn in CSS: f(ull) per 2, h(alf) for an odd one, e(mpty) for the rest */ -}}
+      {{- $r := int $rating -}}
+      {{- range $n := seq 5 -}}<i class="{{ cond (ge $r (mul $n 2)) "f" (cond (eq $r (sub (mul $n 2) 1)) "h" "e") }}"></i>{{- end -}}
     {{- end -}}
     {{- with $scrobbleText -}}
       {{- if gt $rating 0 }}<span class="media-scrobbles"> · </span>{{ end -}}

@@ -3,7 +3,7 @@ title: "Experience"
 layout: "experience"
 ---
 
-<a href="https://cv.ryancranie.com" target="_blank" style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(255,255,255,0.6);text-decoration:underline;text-decoration-color:rgba(255,255,255,0.3);">view my complete cv ↗</a>
+<a href="https://cv.ryancranie.com" target="_blank" rel="noopener" class="cv-link">view my complete cv ↗</a>
 
 ## Work Experience
 
@@ -16,13 +16,13 @@ Working in 2nd line IT support within a hybrid Azure AD environment. Day-to-day 
 
 ## Certifications
 
-<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:2rem 0;align-items:start;">
+<div class="cert-grid">
 
-<div style="min-width:0;overflow:hidden;"><div style="position:relative;width:100%;padding-bottom:100%;overflow:hidden;border-radius:4px;"><img src="ccna.png" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;"></div><p style="font-size:13px;color:rgba(255,255,255,0.8);margin:0.5rem 0 2px;font-weight:500;text-align:center;">Cisco CCNA</p><p style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(255,255,255,0.55);margin:0;text-align:center;">200-301 v1.1 · May 2026</p></div>
+<div class="cert"><div class="cert-img"><img src="ccna.png" alt="Cisco CCNA certificate"></div><p class="cert-name">Cisco CCNA</p><p class="cert-meta">200-301 v1.1 · May 2026</p></div>
 
-<div style="min-width:0;overflow:hidden;"><div style="position:relative;width:100%;padding-bottom:100%;overflow:hidden;border-radius:4px;"><img src="netplus.png" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;"></div><p style="font-size:13px;color:rgba(255,255,255,0.8);margin:0.5rem 0 2px;font-weight:500;text-align:center;">CompTIA Network+</p><p style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(255,255,255,0.55);margin:0;text-align:center;">N10-009 · March 2026</p></div>
+<div class="cert"><div class="cert-img"><img src="netplus.png" alt="CompTIA Network+ certificate"></div><p class="cert-name">CompTIA Network+</p><p class="cert-meta">N10-009 · March 2026</p></div>
 
-<div style="min-width:0;overflow:hidden;"><div style="position:relative;width:100%;padding-bottom:100%;overflow:hidden;border-radius:4px;"><img src="secplus.png" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;"></div><p style="font-size:13px;color:rgba(255,255,255,0.8);margin:0.5rem 0 2px;font-weight:500;text-align:center;">CompTIA Security+</p><p style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(255,255,255,0.55);margin:0;text-align:center;">SY0-701 · March 2026</p></div>
+<div class="cert"><div class="cert-img"><img src="secplus.png" alt="CompTIA Security+ certificate"></div><p class="cert-name">CompTIA Security+</p><p class="cert-meta">SY0-701 · March 2026</p></div>
 
 </div>
 
