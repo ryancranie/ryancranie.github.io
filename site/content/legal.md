@@ -44,7 +44,7 @@ My most recent scrobble and its album art come from [Last.fm](https://www.last.f
 
 This site sets no cookies, uses no analytics and stores nothing in your browser.
 
-Fonts are loaded from Google Fonts and the diagram library (Mermaid) from jsDelivr. These CDNs receive your IP address as part of a normal web request.
+Fonts are hosted on this site. The diagram library (Mermaid) is loaded from jsDelivr, which receives your IP address as part of a normal web request.
 
 The media page loads my most recent scrobble through api.ryancranie.com, and its album image is loaded from Last.fm's image CDN, which receives your IP address as part of a normal web request.
 

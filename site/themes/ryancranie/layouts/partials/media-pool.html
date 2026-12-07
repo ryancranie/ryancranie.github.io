@@ -18,10 +18,10 @@
   var pool;
   try { pool = JSON.parse(document.getElementById('media-pool').textContent); } catch(e){ return; }
 
-  function dots(r){                       // r = 1–10 → five dots: ● per 2, ◐ for an odd one
-    var full = Math.floor(r / 2), half = r % 2;
-    return '<span class="media-rating-on">' + '●'.repeat(full) + '◐'.repeat(half) + '</span>' +
-      '<span class="media-rating-off">' + '○'.repeat(5 - full - half) + '</span>';
+  function dots(r){                       // r = 1–10 → five CSS dots: full per 2, half for an odd one, empty for the rest
+    var out = '';
+    for(var n = 1; n <= 5; n++) out += '<i class="' + (r >= n * 2 ? 'f' : r === n * 2 - 1 ? 'h' : 'e') + '"></i>';
+    return out;
   }
 
   function fill(card, e){

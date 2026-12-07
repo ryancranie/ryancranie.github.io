@@ -29,7 +29,7 @@ The DMZ runs on a physically separate node, VLAN 50 is pruned at the switch so i
 
 Hosting game servers in the DMZ is something I have particularly enjoyed. It forced me to think carefully about how you give something internet access while keeping it genuinely isolated from everything else on the network.
 
-For a detailed technical writeup and full documentation of the build, see the [homelab repository on GitHub](https://github.com/ryancranie/homelab).
+<p class="note">Lots of changes since this was written. This section and the full documentation are being updated.</p>
 
 ---
 
