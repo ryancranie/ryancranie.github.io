@@ -99,16 +99,12 @@ footer{padding:28px var(--side)}
 nav{flex-wrap:nowrap;gap:clamp(2px,.6vw,10px)!important;position:relative;z-index:4;padding-top:28px!important;margin-left:-14px}
 .up nav{margin-left:0;padding-left:calc(var(--side) - 14px)!important}
 nav a{position:relative;font:700 clamp(17px,1.4vw,20px)/1 SM,serif;padding:13px 14px 14px}
-nav a:hover{text-decoration:none}
-nav a:before{content:'';position:absolute;left:0;right:0;top:-12px;height:13px;background:var(--yel);clip-path:polygon(6px 100%,9px 0,27px 100%,calc(100% - 27px) 100%,calc(100% - 9px) 0,calc(100% - 6px) 100%);transform:scaleY(0);transform-origin:50% 100%;transition:transform .18s}
+nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+nav a.here:hover{text-decoration:none}
 nav a.here{background:var(--yel);color:var(--ink);border-radius:7px}
-nav a.here:before,nav a:hover:before{transform:none}
 @media(max-width:560px){nav,.up nav{padding:26px 0 0!important;margin:0 calc(10px - var(--side));justify-content:space-between;gap:0!important}
   .up nav{margin:0 10px}
   nav a{font-size:clamp(14px,4.3vw,19px)!important;padding:12px clamp(4px,1.6vw,12px) 13px}
-  nav a:before{clip-path:polygon(4px 100%,6px 0,17px 100%,calc(100% - 17px) 100%,calc(100% - 6px) 0,calc(100% - 4px) 100%)}
-}
-@media(prefers-reduced-motion:reduce){nav a:before{transition:none}
 }
 .top b{margin-left:calc(var(--n)*.2)}
 .bot b{position:relative;font-size:calc(var(--n)*1.32);margin-top:-.275em}
@@ -284,3 +280,16 @@ button.on{color:var(--yel);text-decoration:underline;text-underline-offset:.35em
 .car .nc { display: flex; align-items: flex-end; height: 100%; width: 100%; padding: 14px; background: #40405a; font: 700 24px/1.15 SM, serif; }
 footer span { font-size: 14px; color: #a5a18c; padding: 13px 0; }
 .po img, .vid img { height: auto; }
+
+/* email under the bio and at the end of Experience, and the note beside the CV */
+.em { font: 600 clamp(18px, 1.55vw, 22px)/1.5 PS, sans-serif; margin-top: 18px; }
+.cvl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.cvl span { font-size: 16px; color: #5a5a7a; }
+.em b { font: 700 1.1em/1 SM, serif; margin-right: .35em; }
+.tl .em { max-width: none; text-align: center; margin-top: clamp(38px, 4.6vw, 70px); }
+/* the names, page titles and cats are already sized to the screen, so the phone's text size setting leaves them alone */
+h1 b, header h1, header pre { -webkit-text-size-adjust: none; text-size-adjust: none; }
+h1 nav { -webkit-text-size-adjust: auto; text-size-adjust: auto; }
+
+/* bigger text on a phone: the tabs go onto a second line, never off the edge */
+@media (max-width: 560px) { nav, .up nav { flex-wrap: wrap; row-gap: 12px !important; } }
