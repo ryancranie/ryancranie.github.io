@@ -1,0 +1,252 @@
+# Written by the hub (Update site): the titles Ryan recommends. Edits here are overwritten.
+- kind: movies
+  title: Parasite
+  creator: Bong Joon Ho
+  year: 2019
+  genre:
+  - Comedy
+  - Thriller
+  cover: /img/favourites/movies-parasite.jpg
+- kind: movies
+  title: Good Time
+  creator: Josh Safdie, Benny Safdie
+  year: 2017
+  genre:
+  - Crime
+  - Thriller
+  cover: /img/favourites/movies-good-time.jpg
+- kind: movies
+  title: Little Miss Sunshine
+  creator: Jonathan Dayton, Valerie Faris
+  year: 2006
+  genre:
+  - Comedy
+  - Drama
+  cover: /img/favourites/movies-little-miss-sunshine.jpg
+- kind: movies
+  title: Good Will Hunting
+  creator: Gus Van Sant
+  year: 1997
+  genre:
+  - Drama
+  cover: /img/favourites/movies-good-will-hunting.jpg
+- kind: movies
+  title: Kiki's Delivery Service
+  creator: Hayao Miyazaki
+  year: 1989
+  genre:
+  - Anime
+  - Animation
+  cover: /img/favourites/movies-kiki-s-delivery-service.jpg
+- kind: movies
+  title: 'Vampire Hunter D: Bloodlust'
+  creator: Yoshiaki Kawajiri
+  year: 2001
+  genre:
+  - Anime
+  - Animation
+  cover: /img/favourites/movies-vampire-hunter-d-bloodlust.jpg
+- kind: movies
+  title: Perfect Blue
+  creator: Satoshi Kon
+  year: 1998
+  genre:
+  - Anime
+  - Animation
+  cover: /img/favourites/movies-perfect-blue.jpg
+- kind: tv
+  title: Better Call Saul
+  creator: Vince Gilligan
+  year: 2015
+  genre:
+  - Crime
+  - Drama
+  cover: /img/favourites/tv-better-call-saul.jpg
+- kind: tv
+  title: BoJack Horseman
+  creator: Raphael Bob-Waksberg
+  year: 2014
+  genre:
+  - Animation
+  - Comedy
+  cover: /img/favourites/tv-bojack-horseman.jpg
+- kind: tv
+  title: Breaking Bad
+  creator: Vince Gilligan
+  year: 2008
+  genre:
+  - Drama
+  - Crime
+  cover: /img/favourites/tv-breaking-bad.jpg
+- kind: tv
+  title: Death Note
+  year: 2006
+  genre:
+  - Anime
+  - Animation
+  cover: /img/favourites/tv-death-note.jpg
+- kind: tv
+  title: Serial Experiments Lain
+  year: 1998
+  genre:
+  - Anime
+  - Animation
+  cover: /img/favourites/tv-serial-experiments-lain.jpg
+- kind: games
+  title: Counter-Strike 2
+  creator: Valve
+  year: 2023
+  genre:
+  - Action
+  - Free To Play
+  cover: /img/favourites/games-counter-strike-2.jpg
+- kind: games
+  title: The Last of Us Part I
+  creator: Naughty Dog LLC
+  year: 2022
+  genre:
+  - Action
+  - Adventure
+  cover: /img/favourites/games-the-last-of-ustm-part-i.jpg
+- kind: games
+  title: Papers, Please
+  creator: Lucas Pope
+  year: 2013
+  genre:
+  - Adventure
+  - Indie
+  cover: /img/favourites/games-papers-please.jpg
+- kind: games
+  title: Stardew Valley
+  creator: ConcernedApe
+  year: 2016
+  genre:
+  - Indie
+  - RPG
+  cover: /img/favourites/games-stardew-valley.jpg
+- kind: games
+  title: osu!
+  creator: ppy
+  year: 2007
+  genre:
+  - Rhythm
+  cover: /img/favourites/games-osu.jpg
+- kind: games
+  title: BattleBlock Theater
+  creator: The Behemoth
+  year: 2013
+  genre:
+  - Action
+  - Adventure
+  cover: /img/favourites/games-battleblock-theater.jpg
+- kind: games
+  title: Phasmophobia
+  creator: Kinetic Games
+  year: 2020
+  genre:
+  - Action
+  - Indie
+  cover: /img/favourites/games-phasmophobia.jpg
+- kind: games
+  title: Terraria
+  creator: Re-Logic
+  year: 2011
+  genre:
+  - Action
+  - Adventure
+  cover: /img/favourites/games-terraria.jpg
+- kind: music
+  title: Deathconsciousness
+  creator: Have a Nice Life
+  year: 2008
+  genre:
+  - shoegaze
+  - post-punk
+  cover: /img/favourites/music-deathconsciousness.jpg
+- kind: music
+  title: American Football
+  creator: American Football
+  year: 1999
+  genre:
+  - math rock
+  - midwest emo
+  cover: /img/favourites/music-american-football.jpg
+- kind: music
+  title: Music Has the Right to Children
+  creator: Boards of Canada
+  year: 1998
+  genre:
+  - idm
+  - ambient
+  cover: /img/favourites/music-music-has-the-right-to-children.jpg
+- kind: music
+  title: Static & Silence
+  creator: The Sundays
+  year: 1997
+  genre:
+  - dream pop
+  - pop rock
+  cover: /img/favourites/music-static-silence.jpg
+- kind: music
+  title: Grace
+  creator: Jeff Buckley
+  year: 1994
+  genre:
+  - singer-songwriter
+  - alternative rock
+  cover: /img/favourites/music-grace.jpg
+- kind: music
+  title: Jhazmyne’s Lullaby
+  creator: 7 Angels 7 Plagues
+  year: 2001
+  genre:
+  - metalcore
+  - hardcore
+  cover: /img/favourites/music-jhazmynes-lullaby.jpg
+- kind: music
+  title: Brave Murder Day
+  creator: Katatonia
+  year: 1996
+  genre:
+  - doom metal
+  - death-doom metal
+  cover: /img/favourites/music-brave-murder-day.jpg
+- kind: music
+  title: Redeemer
+  creator: Norma Jean
+  year: 2006
+  genre:
+  - metalcore
+  cover: /img/favourites/music-redeemer.jpg
+- kind: music
+  title: en glad titel på en sorglig skiva
+  creator: stoort neer
+  year: 2018
+  genre:
+  - progressive metal
+  - deathcore
+  cover: /img/favourites/music-en-glad-titel-pa-en-sorglig-skiva.jpg
+- kind: music
+  title: The Power of Failing
+  creator: Mineral
+  year: 1996
+  genre:
+  - emo
+  - indie rock
+  cover: /img/favourites/music-the-power-of-failing.jpg
+- kind: music
+  title: For Lovers
+  creator: Lamp
+  year: 2004
+  genre:
+  - shibuya-kei
+  - pop
+  cover: /img/favourites/music-for-lovers.jpg
+- kind: music
+  title: Single Use Stress Balls
+  creator: The Last Whole Earth Catalog
+  year: 2020
+  genre:
+  - folk
+  - experimental
+  cover: /img/favourites/music-single-use-stress-balls.jpg
