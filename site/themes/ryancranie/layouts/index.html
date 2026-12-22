@@ -1,63 +1,97 @@
 {{ define "main" }}
-<div class="home-heading">
-  <h1>Ryan Cranie</h1>
-  <p class="hero-subtitle">infrastructure engineer · super pro gamer · cool awesome guy</p>
-</div>
-
-{{ $types := slice
-  (dict "key" "music"  "label" "album")
-  (dict "key" "movies" "label" "film")
-  (dict "key" "games"  "label" "game")
-  (dict "key" "tv"     "label" "tv")
-  (dict "key" "novels" "label" "novel")
-}}
-
-{{/* Per type: favourites (rated 4+), or all finished if none are; never nsfw. Top rated is the no-JS default. */}}
-{{ $pool := dict }}
-{{ $picks := slice }}
-{{ range $types }}
-  {{ $ranked := where (partial "media-ranked.html" (partialCached "media-entries.html" .key .key)) "nsfw" "ne" true }}
-  {{ if $ranked }}
-    {{ $favs := where $ranked "rating" "ge" 8 }}
-    {{ $pool = merge $pool (dict .key (cond (gt (len $favs) 0) $favs $ranked)) }}
-    {{ $picks = $picks | append (dict "key" .key "label" .label "item" (index $ranked 0)) }}
-  {{ end }}
+<header><h1 style="font:inherit"><div class="top">{{ partial "nav.html" . }}<div class="row"><b>Ryan</b><pre class="cat" aria-hidden="true">   /\_/\
+  ( o.o )
+   > ^ &lt;
+  /     \
+ (  | |  )__
+  \_|_|_/___)</pre><pre class="cat slimcat" aria-hidden="true"> /\_/\
+( o.o )
+ > ^ &lt;
+ |   |
+ (_|_)~</pre></div></div>
+<div class="wallh"></div><div class="bot"><div class="row"><b>Cranie</b><pre class="cat" aria-hidden="true">   /\_/\
+  ( -.- )________
+   > ^ &lt;         \
+  (               )~~
+   \__)__)_______/</pre></div></div></h1></header>
+<section class="sec me"><pre class="bg " aria-hidden="true" data-d="-0.14" style="right:8%;top:14%;--c:#40405a;--z:22px">  /\_/\        /
+ ( o.o )______/
+  \          /
+   ||-----||</pre><pre class="bg " aria-hidden="true" data-d="0.1" style="right:33%;top:62%;--c:#40405a;--z:17px">  o
+ (_)   o
+      (_)</pre><pre class="bg " aria-hidden="true" data-d="0.12" style="right:10%;top:66%;--c:#40405a;--z:18px">  /\_/\
+ ( o.o )__
+ (________)</pre>
+<p class="bio">it generalist&nbsp;· super cool guy&nbsp;· homelabber and pro gamer</p>
+<h2 class="job">Infrastructure Engineering Professional @&nbsp;BT&nbsp;Group</h2>
+<p class="sum">Currently specialising in firewalls, studying for multi-vendor architecture. Industry certified in networking and security. 1st in BSc (Hons) Cyber Security and Networks. Team UK at WorldSkills Asia 2023, ITNSA.</p><div class="cr" aria-hidden="true"><pre style="color:#40405a;font-size:14px">  /\_/\        /
+ ( o.o )______/
+  \          /
+   ||-----||</pre><pre style="color:#40405a;font-size:13px">  o
+ (_)   o
+      (_)</pre></div></section>
+<section class="sec"><pre class="bg " aria-hidden="true" data-d="0.14" style="right:9%;top:1.5%;--c:#40405a;--z:22px">            __
+  /\_/\    /  \~
+ ( -.- )__/   |
+  \_________|_|</pre><pre class="bg " aria-hidden="true" data-d="-0.1" style="right:38%;top:4%;--c:#40405a;--z:18px">  /\ /\
+ (     )
+ (     )
+  \___/~~~</pre><pre class="bg " aria-hidden="true" data-d="0.16" style="right:4px;top:19%;--c:#40405a;--z:18px">   /\_/\
+  ( o.o )
+   &gt; ^ &lt;
+  /     \
+ (  | |  )__
+  \_|_|_/___)</pre><pre class="bg " aria-hidden="true" data-d="-0.12" style="left:2px;top:24%;--c:#40405a;--z:17px">  o
+ (_)   o
+      (_)</pre><pre class="bg " aria-hidden="true" data-d="-0.14" style="right:7%;top:33%;--c:#40405a;--z:19px">  /\_/\
+ ( o.o )__
+ (________)</pre><pre class="bg " aria-hidden="true" data-d="0.12" style="left:0;top:37%;--c:#40405a;--z:18px">   /\_/\
+  ( o.o )
+   &gt; ^ &lt;
+  /     \
+ (  | |  )__
+  \_|_|_/___)</pre><pre class="bg " aria-hidden="true" data-d="0.14" style="right:3%;top:47%;--c:#40405a;--z:19px">  /\_/\        /
+ ( o.o )______/
+  \          /
+   ||-----||</pre><pre class="bg " aria-hidden="true" data-d="-0.1" style="left:1%;top:55%;--c:#40405a;--z:18px">  /\ /\
+ (     )
+ (     )
+  \___/~~~</pre><pre class="bg " aria-hidden="true" data-d="0.12" style="right:3%;top:61%;--c:#40405a;--z:18px">   /\_/\
+  ( -.- )________
+   &gt; ^ &lt;         \
+  (               )~~
+   \__)__)_______/</pre><pre class="bg " aria-hidden="true" data-d="0.1" style="left:0;top:70%;--c:#40405a;--z:17px">  /\_/\
+ ( o.o )__
+ (________)</pre><pre class="bg " aria-hidden="true" data-d="-0.12" style="right:9%;top:74%;--c:#40405a;--z:18px">  o
+ (_)   o
+      (_)</pre>
+<h2>The lab</h2>
+<p class="intro">Where I learn and do everything, homelabbing - super enjoyable and I recommend it widely.</p>
+{{ partial "lab.html" . }}
+<div class="cr" aria-hidden="true"><pre style="color:#40405a;font-size:14px">  /\_/\
+ ( o.o )__
+ (________)</pre><pre style="color:#40405a;font-size:13px">  /\ /\
+ (     )
+ (     )
+  \___/~~~</pre></div>
+<div class="areas">
+<article><h3>Study</h3><p>I build and host my own networks for multi-vendor firewall study. My setup uses AI to teach one step at a time, check my answers and turn what I miss into flashcards.</p></article>
+<article><h3>Local AI</h3><p>Language models on my own hardware, which can search my notes and answer from them.</p></article>
+<article><h3>My own apps</h3><p>A personal hub for tasks and planning, and a study app, both built around how I work.</p></article>
+<article><h3>Automation</h3><p>Setups are described in Git. Changes are reviewed before they go live, and scheduled checks catch drift.</p></article>
+<article><h3>Monitoring</h3><p>Graphs, logs and disk health in one place, with alerts to my phone.</p></article>
+<article><h3>Backups</h3><p>Automatic copies on separate machines, with restores tested.</p></article></div><div class="cr" aria-hidden="true"><pre style="color:#40405a;font-size:13px">   /\_/\
+  ( -.- )________
+   &gt; ^ &lt;         \
+  (               )~~
+   \__)__)_______/</pre><pre style="color:#40405a;font-size:13px">   /\_/\
+  ( o.o )
+   &gt; ^ &lt;
+  /     \
+ (  | |  )__
+  \_|_|_/___)</pre></div></section>
+<div class="wallh"></div>
+<section class="paper">
+<div class="links"><a href="/experience/"><strong>Experience</strong><span>Work, certifications and WorldSkills UK</span></a><a href="/blog/"><strong>Writing</strong><span>Blog posts on tech and everything else</span></a>{{ if hugo.Data.favourites }}<a href="/favourites/"><strong>Favourites</strong><span>Films, shows, games, music and books</span></a>{{ end }}</div></section>
 {{ end }}
-
-{{ if $picks }}
-<div class="media-heading media-heading-home">
-  <h2><a href="/media/" class="media-section-link">Media I like</a></h2>
-  {{ partial "media-refresh.html" "showcase" }}
-</div>
-{{/* the square album (first) at 3fr, portrait covers at 2fr, so all covers are the same height */}}
-{{ $portrait := len (where $picks "key" "ne" "music") }}
-<div class="media-showcase" style="grid-template-columns:{{ if lt $portrait (len $picks) }}minmax(0, 3fr) {{ end }}{{ with $portrait }}repeat({{ . }}, minmax(0, 2fr)){{ end }};">
-  {{/* mobile widths: the first two cards share row 1 (square album 3 : portrait 2), the rest
-    split row 2 equally; gaps are 1rem */}}
-  {{ $n := len $picks }}
-  {{ $squareFirst := and (gt $n 0) (eq (index $picks 0).key "music") }}
-  {{ range $i, $p := $picks }}
-    {{ $basis := "100%" }}
-    {{ if and (lt $i 2) (ge $n 2) }}
-      {{ $basis = cond $squareFirst (cond (eq $i 0) "calc((100% - 1rem) * 0.6)" "calc((100% - 1rem) * 0.4)") "calc((100% - 1rem) / 2)" }}
-    {{ else if ge $i 2 }}
-      {{ $k := sub $n 2 }}
-      {{ $basis = printf "calc((100%% - %drem) / %d)" (sub $k 1) $k }}
-    {{ end }}
-  <div class="media-pick{{ if eq .key "music" }} media-pick-square{{ end }}" data-pool-pick="{{ .key }}" style="--m-basis: {{ $basis | safeCSS }};">
-    <a class="media-pick-link" href="/media/{{ .key }}/?focus={{ partial "media-slug.html" .item }}">
-      {{ partial "media-card.html" (dict "item" .item "type" .key "compact" true "label" .label) }}
-    </a>
-  </div>
-  {{ end }}
-</div>
-{{ partial "media-pool.html" (dict "pick" $pool) }}
-{{ partial "media-tooltip.html" . }}
-{{ end }}
-
-<h2>Recent posts</h2>
-{{ $posts := partial "sorted-blog-posts.html" . }}
-{{ range first 5 $posts }}
-  {{ partial "post-row.html" . }}
-{{ end }}
-{{ end }}
+{{ define "scripts" }}{{ partial "script.html" "js/lab.js" }}{{ end }}

@@ -1,0 +1,9 @@
+{{ define "main" }}
+<header class="hd2">{{ partial "nav.html" . }}<div class="rw"><h1>{{ .Title }}</h1>{{ partial "cat.html" "loaf" }}</div></header>
+<div class="wallh"></div>
+<main class="low2 ps">
+{{- range .RegularPages.ByDate.Reverse }}
+<a class="po" href="{{ .RelPermalink }}">{{ with .Params.image }}<img src="{{ . }}" alt="" width="1280" height="720">{{ end }}<div><h2>{{ .Title }}</h2><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time><p>{{ .Description | default (.Summary | plainify | truncate 180) }}</p></div></a>
+{{- end }}
+</main>
+{{ end }}

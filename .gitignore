@@ -15,10 +15,3 @@ Thumbs.db
 # Secrets
 .env
 
-# Last.fm scrobble history (large; lastfm-sync's local seed, never committed)
-scripts/import/lastfm_scrobbles*.json
-
-# Python virtualenv and bytecode for scripts/
-.venv/
-__pycache__/
-*.pyc

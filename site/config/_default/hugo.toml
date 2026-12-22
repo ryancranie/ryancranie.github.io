@@ -1,12 +1,12 @@
 baseURL = "https://www.ryancranie.com/"
-languageCode = "en-gb"
+locale = "en-gb"
 title = "Ryan Cranie"
 theme = "ryancranie"
 enableRobotsTXT = false
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "IT professional, homelab builder, osu! player. Writing about networking, infrastructure, and whatever else."
+  description = "Infrastructure Engineering Professional at BT Group, currently specialising in firewalls. Homelab, experience and writing."
 
 [markup.highlight]
   noClasses = false

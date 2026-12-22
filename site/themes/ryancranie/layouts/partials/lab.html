@@ -1,0 +1,20 @@
+{{- /* One drawing, three heights: wide, phone, small phone. Each layer: name, text, and its place in the three drawings. */ -}}
+{{- $layers := slice
+  (dict "h" "Internet" "p" "Everything outside. Nothing out there gets trusted by default." "wide" "10.64%" "slim" "7.79%" "tiny" "5.95%")
+  (dict "h" "Firewall" "p" "Sits between the internet and every zone, and decides what gets through in each direction." "wide" "30.37%" "slim" "28.93%" "tiny" "28.00%")
+  (dict "h" "Networks" "p" "Segmented into zones, so a problem in one part stays away from the rest." "wide" "50.09%" "slim" "50.07%" "tiny" "50.05%")
+  (dict "h" "Servers" "p" "A cluster running virtual machines and containers, set up from Git and checked on a schedule." "wide" "69.82%" "slim" "71.21%" "tiny" "72.10%")
+  (dict "h" "Services" "p" "The apps I use every day. Some are open source and some I built myself." "wide" "89.54%" "slim" "92.35%" "tiny" "94.15%")
+-}}
+<div class="lay wide" data-gap="215">
+{{ partial "lab-wide.html" . }}
+<div class="lt">{{ range $layers }}<div style="top:{{ .wide }}"><h3>{{ .h }}</h3><p>{{ .p }}</p></div>{{ end }}</div>
+</div>
+<div class="lay slim" data-gap="315">
+{{ partial "lab-slim.html" . }}
+<div class="lt">{{ range $layers }}<div style="top:{{ .slim }}"><h3>{{ .h }}</h3><p>{{ .p }}</p></div>{{ end }}</div>
+</div>
+<div class="lay tiny" data-gap="430">
+{{ partial "lab-tiny.html" . }}
+<div class="lt">{{ range $layers }}<div style="top:{{ .tiny }}"><h3>{{ .h }}</h3><p>{{ .p }}</p></div>{{ end }}</div>
+</div>

@@ -4,7 +4,7 @@ date: 2026-03-05
 tags: ["music"]
 image: "/img/profile/ryan_profile_picture.jpg"
 pinned: 3
-draft: false
+draft: true
 ---
 
 Some cool stuff I have been into this month:

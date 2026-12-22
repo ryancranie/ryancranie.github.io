@@ -1,12 +1,5 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-
-{{/* Blog posts only, so this template never lists pages from other sections */}}
-{{ $posts := partial "sorted-blog-posts.html" . }}
-
-<div id="post-list">
-  {{ range $posts }}
-    {{ partial "post-row.html" . }}
-  {{ end }}
-</div>
+<header class="hd2">{{ partial "nav.html" . }}<div class="rw"><h1>{{ .Title }}</h1></div></header>
+<div class="wallh"></div>
+<main class="low2 none"><ul>{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul></main>
 {{ end }}

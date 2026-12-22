@@ -1,4 +1,0 @@
----
-title: "Music"
-mediaType: "music"
----

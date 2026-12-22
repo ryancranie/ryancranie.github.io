@@ -8,7 +8,7 @@ All writing and original images on this site are © Ryan Cranie unless stated ot
 
 ## Media data and artwork
 
-Covers and metadata on the [media](/media/) pages come from third-party sources and are hosted on this site. Cover art remains the property of its respective owners.
+Covers and details on the Favourites page come from third-party sources and are hosted on this site. Cover art remains the property of its respective owners.
 
 ### TMDB
 
@@ -38,16 +38,16 @@ Album data and covers not available from MusicBrainz come from [Deezer](https://
 
 ### Last.fm
 
-My most recent scrobble and its album art come from [Last.fm](https://www.last.fm), and music genres are based on Last.fm tags.
+Music genres are based on [Last.fm](https://www.last.fm) tags.
+
+### Icons
+
+The service icons on the Experience page are from [Simple Icons](https://simpleicons.org). Logos and names are trademarks of their owners.
 
 ## Privacy
 
 This site sets no cookies, uses no analytics and stores nothing in your browser.
 
-Fonts are hosted on this site. The diagram library (Mermaid) is loaded from jsDelivr, which receives your IP address as part of a normal web request.
-
-The media page loads my most recent scrobble through api.ryancranie.com, and its album image is loaded from Last.fm's image CDN, which receives your IP address as part of a normal web request.
-
-Some blog posts embed YouTube videos. When one of those embeds loads, YouTube may set its own cookies and collect data under [Google's privacy policy](https://policies.google.com/privacy).
+Fonts, pictures and scripts are all hosted on this site. Links to YouTube and other sites only load when you open them.
 
 The site is hosted on GitHub Pages, which may log visitor IP addresses for security purposes.

@@ -1,4 +1,3 @@
 ---
-title: "Home"
-layout: "index"
+title: "Ryan Cranie"
 ---

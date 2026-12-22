@@ -1,0 +1,3 @@
+{{- /* The cats beside page titles; the drawings must match the ones in js/cats.js to move. */ -}}
+{{- $cats := dict "loaf" "  /\\_/\\\n ( o.o )__\n (________)" "sleep" "   /\\_/\\\n  ( -.- )________\n   > ^ <         \\\n  (               )~~\n   \\__)__)_______/" "back" "  /\\ /\\\n (     )\n (     )\n  \\___/~~~" -}}
+<pre class="cat" aria-hidden="true">{{ index $cats . }}</pre>
