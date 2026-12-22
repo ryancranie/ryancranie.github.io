@@ -1,7 +1,8 @@
-{{ $id := .Get "id" }}
-{{ $width := .Get "width" | default "100%" }}
-<figure class="video" style="max-width:{{ $width }};">
-  <div class="video-frame">
-    <iframe src="https://www.youtube.com/embed/{{ $id }}" title="YouTube video" allowfullscreen loading="lazy"></iframe>
-  </div>
-</figure>
+{{- /* A picture that links to the video, so YouTube loads nothing until you click. Thumbnail: /img/posts/<id>.jpg */ -}}
+{{- $id := .Get "id" -}}
+{{- $img := printf "/img/posts/%s.jpg" $id -}}
+{{- if fileExists (printf "static%s" $img) -}}
+<a class="vid" href="https://www.youtube.com/watch?v={{ $id }}"><img src="{{ $img }}" alt="" width="1280" height="720"><span>Watch on YouTube</span></a>
+{{- else -}}
+<p><a class="btn" style="text-decoration:none" href="https://www.youtube.com/watch?v={{ $id }}">Watch on YouTube</a></p>
+{{- end -}}

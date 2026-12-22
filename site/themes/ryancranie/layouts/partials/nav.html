@@ -1,0 +1,5 @@
+{{- /* Favourites shows once the hub has published at least one title. */ -}}
+{{- $url := .RelPermalink -}}
+{{- $tabs := slice (dict "n" "Home" "u" "/") (dict "n" "Experience" "u" "/experience/") (dict "n" "Writing" "u" "/blog/") -}}
+{{- if hugo.Data.favourites }}{{ $tabs = $tabs | append (dict "n" "Favourites" "u" "/favourites/") }}{{ end -}}
+<nav aria-label="Main">{{ range $tabs }}{{ $here := or (eq $url .u) (and (ne .u "/") (hasPrefix $url .u)) }}<a href="{{ .u }}"{{ if $here }} class="here"{{ if eq $url .u }} aria-current="page"{{ end }}{{ end }}>{{ .n }}</a>{{ end }}</nav>

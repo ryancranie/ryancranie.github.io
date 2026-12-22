@@ -1,4 +1,5 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
+<header class="hd2">{{ partial "nav.html" . }}<div class="rw"><h1>{{ .Title }}</h1>{{ partial "cat.html" "sleep" }}</div></header>
+<div class="wallh"></div>
+<main class="low2 ar2 lg">{{ .Content }}</main>
 {{ end }}

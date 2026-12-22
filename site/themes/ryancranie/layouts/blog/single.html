@@ -1,14 +1,12 @@
 {{ define "main" }}
-<div class="post-single">
-<h1>{{ .Title }}</h1>
-<div class="post-meta-line">
-  <span>{{ .Date.Format "02 Jan 2006" }}</span>
-  <span>·</span>
-  {{ range first 1 .Params.tags }}{{ partial "tag-pill.html" . }}{{ end }}
-</div>
+<header class="hd2 pt">{{ partial "nav.html" . }}<div class="rw"><h1>{{ .Title }}</h1></div><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></header>
+<div class="wallh"></div>
+<main class="low2 ar2">
 {{ .Content }}
-<div>
-  <a href="/blog/" class="back-link">← back to blog</a>
-</div>
-</div>
+{{- $posts := .CurrentSection.RegularPages.ByDate.Reverse }}
+{{- $next := .PrevInSection | default (index $posts 0) }}
+{{- if ne $next.RelPermalink .RelPermalink }}
+<div class="nx">Next<a href="{{ $next.RelPermalink }}">{{ $next.Title }}</a></div>
+{{- end }}
+</main>
 {{ end }}

@@ -1,4 +1,4 @@
-<figure class="figure">
-  <img src="{{ .Get "src" }}" alt="{{ .Get "alt" | default "" }}" style="max-width:{{ .Get "width" | default "100%" }};" />
-  {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+<figure>
+  <img src="{{ .Get "src" }}" alt="{{ .Get "alt" | default "" }}" loading="lazy" style="max-width:{{ .Get "width" | default "100%" }}">
+  {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
 </figure>

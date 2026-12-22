@@ -1,0 +1,36 @@
+{{- /* Titles come from site/data/favourites.yaml, written by the hub: only what Ryan recommends, no ratings. */ -}}
+{{ define "main" }}
+{{- $favs := hugo.Data.favourites }}
+{{- $many := dict "movies" "Films" "tv" "TV" "games" "Games" "music" "Music" "novels" "Books" }}
+{{- if $favs }}
+<main class="sc">
+<div class="up"><pre class="bg" aria-hidden="true" data-d="0" style="left:50%;top:44px;--c:#40405a;--z:19px">  /\_/\        /
+ ( o.o )______/
+  \          /
+   ||-----||</pre><pre class="bg" aria-hidden="true" data-d="0" style="right:7%;top:30px;--c:#40405a;--z:16px">  o
+ (_)   o
+      (_)</pre>
+{{ partial "nav.html" . }}
+<div class="hd"><h1>{{ .Title }}</h1><div class="kinds">{{ range $k := slice "movies" "tv" "games" "music" "novels" }}{{ if where $favs "kind" $k }}<button data-k="{{ $k }}">{{ index $many $k }}</button>{{ end }}{{ end }}</div></div>
+<div class="cw">
+<div class="car" tabindex="0" aria-label="Favourites, scroll sideways">
+{{- range $f := $favs }}
+<figure{{ if eq .kind "music" }} class="q"{{ end }}>{{ with .cover }}<img src="{{ . }}" alt="{{ $f.title }}">{{ else }}<span class="nc">{{ .title }}</span>{{ end }}</figure>
+{{- end }}
+</div>
+<button class="ar" id="pv" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+<button class="ar" id="nx" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+</div></div>
+<div class="wallh"></div>
+<div class="low"><div class="cap" aria-live="polite"><h2></h2><p class="by"></p><p class="mt"></p><p class="cm"></p></div></div>
+</main>
+{{- $d := slice }}
+{{- range $favs }}{{ $d = $d | append (dict "t" .title "k" .kind "by" (.creator | default "") "y" (.year | default "") "g" (delimit (apply (.genre | default slice) "humanize" ".") ", ") "c" (.note | default "")) }}{{ end }}
+<script type="application/json" id="favs">{{ $d | jsonify | safeJS }}</script>
+{{- else }}
+<header class="hd2">{{ partial "nav.html" . }}<div class="rw"><h1>{{ .Title }}</h1></div></header>
+<div class="wallh"></div>
+<main class="low2 none"><p>Nothing here yet.</p></main>
+{{- end }}
+{{ end }}
+{{ define "scripts" }}{{ if hugo.Data.favourites }}{{ partial "script.html" "js/favourites.js" }}{{ end }}{{ end }}
