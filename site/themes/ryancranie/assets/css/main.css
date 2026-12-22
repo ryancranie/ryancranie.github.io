@@ -284,3 +284,16 @@ button.on{color:var(--yel);text-decoration:underline;text-underline-offset:.35em
 .car .nc { display: flex; align-items: flex-end; height: 100%; width: 100%; padding: 14px; background: #40405a; font: 700 24px/1.15 SM, serif; }
 footer span { font-size: 14px; color: #a5a18c; padding: 13px 0; }
 .po img, .vid img { height: auto; }
+
+/* email under the bio and at the end of Experience, and the note beside the CV */
+.em { font: 600 clamp(18px, 1.55vw, 22px)/1.5 PS, sans-serif; margin-top: 18px; }
+.cvl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.cvl span { font-size: 16px; color: #5a5a7a; }
+.ct2 { padding: 0 var(--side) clamp(40px, 5vw, 80px); }
+/* the names, page titles and cats are already sized to the screen, so the phone's text size setting leaves them alone */
+h1 b, header h1, header pre { -webkit-text-size-adjust: none; text-size-adjust: none; }
+h1 nav { -webkit-text-size-adjust: auto; text-size-adjust: auto; }
+.ct2 .em { margin-top: 4px; }
+
+/* bigger text on a phone: the tabs go onto a second line, never off the edge */
+@media (max-width: 560px) { nav, .up nav { flex-wrap: wrap; row-gap: 12px !important; } }
