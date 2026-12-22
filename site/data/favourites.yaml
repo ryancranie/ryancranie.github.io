@@ -235,6 +235,14 @@
   - indie rock
   cover: /img/favourites/music-the-power-of-failing.jpg
 - kind: music
+  title: Crest
+  creator: Bladee & Ecco2K
+  year: 2022
+  genre:
+  - cloud rap
+  - art pop
+  cover: /img/favourites/music-crest.jpg
+- kind: music
   title: For Lovers
   creator: Lamp
   year: 2004
