@@ -1,0 +1,1 @@
+{const e=document.querySelector(".sv"),t=new IntersectionObserver(n=>{n[0].isIntersecting&&(e.classList.add("go"),t.disconnect())},{threshold:.25});t.observe(e)}
